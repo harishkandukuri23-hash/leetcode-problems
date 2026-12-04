@@ -1,5 +1,5 @@
-class Solution(object):
-    def maxSubArray(self, nums):
+class Solution:
+    def maxSubArray(self, nums: list[int]) -> int:
         max=float('-inf')
         sum=0
         for i in range(len(nums)):
