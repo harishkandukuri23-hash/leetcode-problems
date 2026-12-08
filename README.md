@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/harishkandukuri23-hash/leetcode-problems/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/harishkandukuri23-hash/leetcode-problems/tree/master/0090-subsets-ii) |
+| [0784-letter-case-permutation](https://github.com/harishkandukuri23-hash/leetcode-problems/tree/master/0784-letter-case-permutation) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/harishkandukuri23-hash/leetcode-problems/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/harishkandukuri23-hash/leetcode-problems/tree/master/0231-power-of-two) |
 | [0461-hamming-distance](https://github.com/harishkandukuri23-hash/leetcode-problems/tree/master/0461-hamming-distance) |
+| [0784-letter-case-permutation](https://github.com/harishkandukuri23-hash/leetcode-problems/tree/master/0784-letter-case-permutation) |
 ## Linked List
 |  |
 | ------- |
@@ -132,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0345-reverse-vowels-of-a-string](https://github.com/harishkandukuri23-hash/leetcode-problems/tree/master/0345-reverse-vowels-of-a-string) |
+| [0784-letter-case-permutation](https://github.com/harishkandukuri23-hash/leetcode-problems/tree/master/0784-letter-case-permutation) |
 ## Sorting
 |  |
 | ------- |
